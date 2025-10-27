@@ -1,0 +1,28 @@
+<header>
+    <div class = "flex items-center justify-between w-full p-4 text-white bg-gray-600">
+        <!-- Logo -->
+        <div>
+            <a class="/">
+            <p class="text-xl ">FundLocal</p>
+            </a>
+        </div>
+        <div class="flex items-center justify-between space-x-4 nav-links">
+            <ul class="flex space-x-4">
+                <li><a href="{% url 'home' %}">Accueil</a></li>
+                <li><a href="{% url 'about' %}">À propos</a> </li>      
+                <li><a href="{% url 'contact' %}">Contact</a></li>              
+            </ul>
+            <div>
+                <ul class="flex space-x-4">
+                    {% if user.is_authenticated %}
+                        <li><a href="{% url 'profile' user.username %}">Mon profil</a></li>
+                        <li><a href="{% url 'logout' %}">Déconnexion</a></li>
+                    {% else %}
+                        <li class="px-4 py-2 text-gray-100 rounded-md bg-white/50"><a href="{% url 'login' %}">Connexion</a></li>
+                        <li class="px-4 py-2 text-gray-100 rounded-md bg-white/50"><a href="{% url 'register' %}">Inscription</a></li>
+                    {% endif %}
+                </ul>
+            </div>           
+        </div>
+    </div>
+<header/>

@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Projets - FundLocal{% endblock %}
+
+{% block content %}
+<div class="container px-4 py-8 mx-auto">
+    <!-- En-tête -->
+    <div class="mb-8">
+        <h1 class="mb-4 text-3xl font-bold text-gray-800">Découvrez les projets locaux</h1>
+        <p class="text-gray-600">Soutenez des initiatives près de chez vous et contribuez au développement de votre communauté.</p>
+    </div>
+
+    <!-- Filtres et recherche -->
+    <div class="p-6 mb-8 bg-white rounded-lg shadow-md">
+        <div class="flex flex-col gap-4 md:flex-row">
+            <div class="flex-1">
+                <input type="text" 
+                       placeholder="Rechercher un projet..." 
+                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <select class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option>Tous les projets</option>
+                <option>En cours</option>
+                <option>Terminés</option>
+                <option>Bientôt</option>
+            </select>
+            <button class="px-6 py-2 text-white transition-colors bg-blue-500 rounded-lg hover:bg-blue-600">
+                <i class="mr-2 fas fa-filter"></i>Filtrer
+            </button>
+        </div>
+    </div>
+
+    <!-- Grille de projets -->
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        
+        <!-- Carte de projet exemple 1 -->
+        <div class="overflow-hidden transition-shadow bg-white rounded-lg shadow-md hover:shadow-lg">
+            <img src="{% static 'images/project-1.jpg' %}" 
+                 alt="Jardin communautaire" 
+                 class="object-cover w-full h-48">
+            
+            <div class="p-6">
+                <div class="flex items-start justify-between mb-2">
+                    <h3 class="text-xl font-semibold text-gray-800">Jardin communautaire</h3>
+                    <i class="text-gray-300 cursor-pointer fas fa-heart hover:text-red-500"></i>
+                </div>
+                
+                <p class="mb-4 text-gray-600">Création d'un jardin partagé dans le quartier avec des ateliers de permaculture.</p>
+                
+                <div class="flex items-center justify-between mb-4 text-sm text-gray-500">
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Paris 15e</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-euro-sign"></i>
+                        <span>5,000 / 10,000 €</span>
+                    </div>
+                </div>
+                
+                <!-- Barre de progression -->
+                <div class="w-full h-2 mb-4 bg-gray-200 rounded-full">
+                    <div class="h-2 bg-green-500 rounded-full" style="width: 50%"></div>
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-gray-600">25 jours restants</span>
+                    <a href="#" class="px-4 py-2 text-sm text-white bg-blue-500 rounded-lg hover:bg-blue-600">
+                        Soutenir
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte de projet exemple 2 -->
+        <div class="overflow-hidden transition-shadow bg-white rounded-lg shadow-md hover:shadow-lg">
+            <img src="{% static 'images/project-2.jpg' %}" 
+                 alt="Atelier vélo solidaire" 
+                 class="object-cover w-full h-48">
+            
+            <div class="p-6">
+                <div class="flex items-start justify-between mb-2">
+                    <h3 class="text-xl font-semibold text-gray-800">Atelier vélo solidaire</h3>
+                    <i class="text-gray-300 cursor-pointer fas fa-heart hover:text-red-500"></i>
+                </div>
+                
+                <p class="mb-4 text-gray-600">Ouverture d'un atelier d'auto-réparation de vélos avec formation aux mécaniques cycles.</p>
+                
+                <div class="flex items-center justify-between mb-4 text-sm text-gray-500">
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lyon 3e</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-euro-sign"></i>
+                        <span>8,200 / 15,000 €</span>
+                    </div>
+                </div>
+                
+                <!-- Barre de progression -->
+                <div class="w-full h-2 mb-4 bg-gray-200 rounded-full">
+                    <div class="h-2 bg-green-500 rounded-full" style="width: 55%"></div>
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-gray-600">42 jours restants</span>
+                    <a href="#" class="px-4 py-2 text-sm text-white bg-blue-500 rounded-lg hover:bg-blue-600">
+                        Soutenir
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte de projet exemple 3 -->
+        <div class="overflow-hidden transition-shadow bg-white rounded-lg shadow-md hover:shadow-lg">
+            <img src="{% static 'images/project-3.jpg' %}" 
+                 alt="Festival de rue" 
+                 class="object-cover w-full h-48">
+            
+            <div class="p-6">
+                <div class="flex items-start justify-between mb-2">
+                    <h3 class="text-xl font-semibold text-gray-800">Festival de rue artistique</h3>
+                    <i class="text-gray-300 cursor-pointer fas fa-heart hover:text-red-500"></i>
+                </div>
+                
+                <p class="mb-4 text-gray-600">Organisation d'un festival mettant en avant les artistes locaux avec concerts et expositions.</p>
+                
+                <div class="flex items-center justify-between mb-4 text-sm text-gray-500">
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Marseille</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                        <i class="fas fa-euro-sign"></i>
+                        <span>3,500 / 7,000 €</span>
+                    </div>
+                </div>
+                
+                <!-- Barre de progression -->
+                <div class="w-full h-2 mb-4 bg-gray-200 rounded-full">
+                    <div class="h-2 bg-green-500 rounded-full" style="width: 50%"></div>
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-gray-600">18 jours restants</span>
+                    <a href="#" class="px-4 py-2 text-sm text-white bg-blue-500 rounded-lg hover:bg-blue-600">
+                        Soutenir
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="flex justify-center mt-12">
+        <nav class="flex items-center space-x-2">
+            <a href="#" class="px-3 py-2 text-gray-500 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
+                <i class="fas fa-chevron-left"></i>
+            </a>
+            <a href="#" class="px-3 py-2 text-blue-600 border border-blue-300 rounded-lg bg-blue-50">1</a>
+            <a href="#" class="px-3 py-2 text-gray-500 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">2</a>
+            <a href="#" class="px-3 py-2 text-gray-500 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">3</a>
+            <a href="#" class="px-3 py-2 text-gray-500 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
+                <i class="fas fa-chevron-right"></i>
+            </a>
+        </nav>
+    </div>
+</div>
+{% endblock %}

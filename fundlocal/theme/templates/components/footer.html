@@ -1,0 +1,16 @@
+<footer>
+    <div class="container flex justify-between px-4 py-8 mx-auto mt-20 bg-gray-200 border-t border-gray-300 gap-[220px] md:flex-row md:items-center">
+        <div class="flex flex-col mb-4 space-y-2 md:mb-0">
+            <span>
+                <a class="text-3xl font-bold">FundLocal</a>
+            </span>
+            <p>Partagez vos idées et soutenez des projets locaux pour un impact positif dans votre communauté.</p>
+            <p class="text-gray-600">&copy; 2024 FundLocal. Tous droits réservés.</p>
+        </div>
+        <div class="flex flex-col items-center justify-between mt-4 space-y-2 md:mt-0">
+            <a href="{% url 'home' %}" class="mx-2 text-gray-600 hover:text-gray-800">Accueil</a>
+            <a href="{% url 'about' %}" class="mx-2 text-gray-600 hover:text-gray-800">À propos</a>
+            <a href="{% url 'contact' %}" class="mx-2 text-gray-600 hover:text-gray-800">Contact</a>
+        </div>
+    </div>
+</footer>
